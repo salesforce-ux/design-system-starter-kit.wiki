@@ -13,13 +13,13 @@ In a terminal window, run:
 git clone https://github.com/salesforce-ux/design-system-starter-kit.git
 ```
 
-## 1. Create the app and deploy for the first time
+## 2. Create the app and deploy for the first time
 
 1. Go to <https://dashboard.heroku.com/apps>
-2. Click **New › Create new app**
-3. Choose an app name (e.g. "your-app" will create your-app.herokuapp.com)
-4. Click **Create App**
-5. Follow instructions in the "Deploy using Heroku Git" section of the page
+1. Click **New › Create new app**
+1. Choose an app name (e.g. "your-app" will create your-app.herokuapp.com)
+1. Click **Create App**
+1. Follow instructions in the "Deploy using Heroku Git" section of the page
 
 You should execute something like this:
 
@@ -29,16 +29,16 @@ heroku git:remote -a your-app
 git push heroku master
 ```
 
-### 2. Protect your work with a username and password
+### 3. Protect your work with a username and password
 
 1. Go to your Heroku app dashboard
-2. Click **Settings**
-3. Click **Reveal Config Vars**
-4. Create 2 config vars: `USERNAME` and `PASSWORD` with the values of your preference.
+1. Click **Settings**
+1. Click **Reveal Config Vars**
+1. Create 2 config vars: `USERNAME` and `PASSWORD` with the values of your preference.
 
 Next time you load your app, you'll be greeted with an authentication prompt.
 
-## 3. Deploying your changes to Heroku
+## 4. Deploying your changes to Heroku
 
 Deploy your changes to Heroku using git:
 
