@@ -30,7 +30,7 @@ heroku git:remote -a your-app
 git push heroku master
 ```
 
-### 3. Protect your work with a username and password
+## 3. Protect your work with a username and password
 
 1. Go to your Heroku app dashboard
 1. Click **Settings**
