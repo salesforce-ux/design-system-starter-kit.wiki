@@ -2,6 +2,7 @@ If you're working on some rather private or forward looking prototypes, we recom
 
 ## Pre-requisites
 
+1. [Git](https://git-scm.com/)
 1. A [Heroku](https://www.heroku.com) account (free)
 1. [Heroku CLI](https://devcenter.heroku.com/articles/heroku-command-line) (Command Line Interface)
 
