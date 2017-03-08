@@ -18,7 +18,7 @@ Tip: run `npm run lint:js -- --fix` to automatically fix your JavaScript code.
 The most useful enforced rule of the CSS linter is that it will prevent you from committing
 overrides that would interfere with SLDS classes themselves.
 
-```css
+```scss
 // Bad: overriding styles directly on an .slds-* class name
 // The linter will throw an error
 .my-component .slds-button {
